@@ -1,0 +1,87 @@
+*{
+    margin: 5px;
+    padding: 5px;
+}
+body{
+     background-color: rgb(9, 55, 94);
+     padding: 7px;
+     width: auto;
+     height: 450px;
+}
+.padre{
+    background-color: rgb(75, 11, 11);
+    margin: 5px;
+}
+.titulo{
+    background-color: aquamarine;
+}
+.menu{
+    background-color: violet;
+}
+.contenido{
+    background-color: rgb(85, 28, 122);
+    width: auto;
+    height: 550px;
+}
+.pie{
+    background-color: cadetblue;
+}
+.C1{
+    background-color: aqua;
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    /*top: 50px;
+    left: 100px;*/
+    bottom: 50px;
+    right: 50px;
+}
+.C2{
+    background-color: blue;
+    width: 250px;
+    height: 250px;
+    position: fixed;
+    top: 50px;
+    left: 150px;
+}
+.C3{
+    background-color: rgb(21, 134, 40);
+    width: 50px;
+    height: 50px;
+    position: relative;
+    top: 50px;
+}
+.C4{
+    background-color: rgb(213, 224, 222);
+    width: 50px;
+    height: 50px;
+    /*position: relative;
+    top: 0px;
+    left: 200px;*/
+    position: sticky;
+    top: 0px;
+}
+.C22{
+    background-color: beige;
+    width: 60px;
+    height: 60px;
+    position: fixed;
+    border-radius: 50%;
+}
+.C23{
+    background-color: beige;
+    width: 60px;
+    height: 60px;
+    position: fixed;
+    left: 320px;
+    border-radius: 50%;
+}
+.C24{
+    background-color: beige;
+    width: 160px;
+    height: 60px;
+    position: fixed;
+    left: 185px;
+    bottom: 0px;
+    top: 190px;
+}
